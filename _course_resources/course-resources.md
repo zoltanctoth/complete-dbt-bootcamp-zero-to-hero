@@ -12,11 +12,11 @@ Follow the instructions here https://dbtsetup.nordquant.com/  to set up your Sno
 ## Snowflake data import (manual)
 _Only execute these commands if you decided to skip the Automated Snowflake Setup._
 
-It you want to generate key pairs on Windows, PuttyGen is quite intuitive. If you want more guidance of these, [please refer to this walkthrough](https://puttygen.com/).
+It you want to generate key pairs on Windows, Install OpenSSL. If you have GitBash installed, the command should already be installed. Try executing the command `ssh-keygen` in the VSCode terminal.
+If you don't have the command available, [install OpenSSL on Windows first]([https://puttygen.com/](https://vmheaven.io/blog/guides/install-openssl-windows)).
 
 Resources presented:
 * [Snowflake Key-Pair Authentication page](https://docs.snowflake.com/en/user-guide/key-pair-auth)
-* [PuttyGen for Windows](https://puttygen.com/)
 * [AirBnb Source data locations](https://github.com/zoltanctoth/complete-dbt-bootcamp-zero-to-hero/blob/main/_course_resources/source-data-locations.md)
 
 Copy these SQL statements into a Snowflake Worksheet, fill in the public key, select all and execute them (i.e. pressing the play button).
